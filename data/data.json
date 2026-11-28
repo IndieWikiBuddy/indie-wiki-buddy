@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-11-25T07:42:21+00:00",
-  "commit": "8c32a5a8da487056193a5212d3c53453ffbb9d5e",
-  "count": 873,
+  "generated": "2026-11-28T20:00:40+00:00",
+  "commit": "8c9dbd53fa7ba4632fec6ddf976e57f91fd4a590",
+  "count": 874,
   "sites": [
     {
       "id": "ca-detectiuconan",
@@ -1634,6 +1634,26 @@
       "destination_platform": "mediawiki",
       "destination_icon": "azurlanewiki.png",
       "destination_main_page": "Azur_Lane_Wiki",
+      "destination_search_path": "/w/index.php",
+      "destination_content_path": "/wiki/",
+      "language": "EN"
+    },
+    {
+      "id": "en-b3313",
+      "origins_label": "B3313 Fandom Wiki",
+      "origins": [
+        {
+          "origin": "B3313 Fandom Wiki",
+          "origin_base_url": "b3313.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "B3313_Wiki"
+        }
+      ],
+      "destination": "W3313",
+      "destination_base_url": "wiki.b3313.org",
+      "destination_platform": "mediawiki",
+      "destination_icon": "w3313.png",
+      "destination_main_page": "W3313:Plexus",
       "destination_search_path": "/w/index.php",
       "destination_content_path": "/wiki/",
       "language": "EN"

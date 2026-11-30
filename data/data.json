@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-11-28T20:00:40+00:00",
-  "commit": "8c9dbd53fa7ba4632fec6ddf976e57f91fd4a590",
-  "count": 874,
+  "generated": "2026-11-30T06:22:38+00:00",
+  "commit": "4fe39111f28cafa6af92d5f9d71908fe2f3fce50",
+  "count": 875,
   "sites": [
     {
       "id": "ca-detectiuconan",
@@ -8879,6 +8879,27 @@
       "destination_platform": "mediawiki",
       "destination_icon": "lovebullet.png",
       "destination_main_page": "Main_Page",
+      "destination_search_path": "/w/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "Miraheze",
+      "language": "EN"
+    },
+    {
+      "id": "en-lovenikki",
+      "origins_label": "Love Nikki-Dress UP Queen! Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Love Nikki-Dress UP Queen! Fandom Wiki",
+          "origin_base_url": "lovenikki.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Love_Nikki-Dress_UP_Queen!_Wiki"
+        }
+      ],
+      "destination": "Love Nikki Wiki",
+      "destination_base_url": "lovenikki.miraheze.org",
+      "destination_platform": "mediawiki",
+      "destination_icon": "lovenikkiwiki.png",
+      "destination_main_page": "Love_Nikki-Dress_UP_Queen!_Wiki",
       "destination_search_path": "/w/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "Miraheze",

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-07T09:26:01+00:00",
-  "commit": "4a5b72ce21bf6f7d247ca46bc368364debc17cea",
-  "count": 875,
+  "generated": "2026-12-07T09:26:47+00:00",
+  "commit": "cfb8fab2541dc5784690cbc39f23d59e0a5fe561",
+  "count": 876,
   "sites": [
     {
       "id": "ca-detectiuconan",
@@ -13255,6 +13255,27 @@
       "destination_platform": "mediawiki",
       "destination_icon": "southparkarchives.png",
       "destination_main_page": "South_Park_Archives",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
+      "id": "en-sovereigntower",
+      "origins_label": "Sovereign Tower Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Sovereign Tower Fandom Wiki",
+          "origin_base_url": "sovereign-tower.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Sovereign_Tower_Wiki"
+        }
+      ],
+      "destination": "Sovereign Tower Wiki",
+      "destination_base_url": "sovereigntower.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "sovereigntowerwiki.png",
+      "destination_main_page": "Sovereign_Tower_Wiki",
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",

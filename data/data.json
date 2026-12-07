@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-11-30T06:22:38+00:00",
-  "commit": "4fe39111f28cafa6af92d5f9d71908fe2f3fce50",
+  "generated": "2026-12-07T09:26:01+00:00",
+  "commit": "4a5b72ce21bf6f7d247ca46bc368364debc17cea",
   "count": 875,
   "sites": [
     {
@@ -10736,13 +10736,12 @@
         }
       ],
       "destination": "Palia Wiki",
-      "destination_base_url": "palia.wiki.gg",
+      "destination_base_url": "paliawiki.org",
       "destination_platform": "mediawiki",
       "destination_icon": "paliawiki.png",
       "destination_main_page": "Palia_Wiki",
-      "destination_search_path": "/index.php",
-      "destination_content_path": "/wiki/",
-      "destination_host": "wiki.gg",
+      "destination_search_path": "/",
+      "destination_content_path": "/-/",
       "tags": [
         "official"
       ],

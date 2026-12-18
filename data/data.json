@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-14T19:30:52+00:00",
-  "commit": "5d810d060af54a854bb4abbb39ed00fe68320fe2",
-  "count": 877,
+  "generated": "2026-12-18T19:23:40+00:00",
+  "commit": "39c88e547ad4fe0909cdf2a2e48178756f8ed189",
+  "count": 878,
   "sites": [
     {
       "id": "ca-detectiuconan",
@@ -3674,6 +3674,27 @@
       "tags": [
         "official"
       ],
+      "language": "EN"
+    },
+    {
+      "id": "en-darkesthours",
+      "origins_label": "Darkest Hours Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Darkest Hours Fandom Wiki",
+          "origin_base_url": "darkesthours.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Darkest_Hours_Wiki"
+        }
+      ],
+      "destination": "Darkest Hours Wiki",
+      "destination_base_url": "darkesthours.miraheze.org",
+      "destination_platform": "mediawiki",
+      "destination_icon": "darkesthourswiki.png",
+      "destination_main_page": "Main_Page",
+      "destination_search_path": "/w/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "Miraheze",
       "language": "EN"
     },
     {

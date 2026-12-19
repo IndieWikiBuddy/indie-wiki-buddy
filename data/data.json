@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-18T19:23:40+00:00",
-  "commit": "39c88e547ad4fe0909cdf2a2e48178756f8ed189",
+  "generated": "2026-12-19T07:41:07+00:00",
+  "commit": "77963474640730388b00f898405d4a13d154e1a0",
   "count": 878,
   "sites": [
     {
@@ -2695,13 +2695,19 @@
     },
     {
       "id": "en-carrion",
-      "origins_label": "Carrion Fandom Wiki",
+      "origins_label": "Carrion Fandom Wikis",
       "origins": [
         {
           "origin": "Carrion Fandom Wiki",
           "origin_base_url": "carrion.fandom.com",
           "origin_content_path": "/wiki/",
           "origin_main_page": "Carrion_Wiki"
+        },
+        {
+          "origin": "Carrion Game Fandom Wiki",
+          "origin_base_url": "carrion-game.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Carrion_Game_Wiki"
         }
       ],
       "destination": "Carrion Wiki",

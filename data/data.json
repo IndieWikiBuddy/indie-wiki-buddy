@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-19T07:41:07+00:00",
-  "commit": "77963474640730388b00f898405d4a13d154e1a0",
-  "count": 878,
+  "generated": "2026-12-19T07:44:00+00:00",
+  "commit": "34461fa68b9a3fe5bd310747cea935d1c2549a9f",
+  "count": 879,
   "sites": [
     {
       "id": "ca-detectiuconan",
@@ -2383,6 +2383,30 @@
       "destination_platform": "mediawiki",
       "destination_icon": "bookoftravelswiki.png",
       "destination_main_page": "Book_of_Travels_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "tags": [
+        "official"
+      ],
+      "language": "EN"
+    },
+    {
+      "id": "en-bopathoftheteallotus",
+      "origins_label": "Bо̄: Path of the Teal Lotus Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Bо̄: Path of the Teal Lotus Fandom Wiki",
+          "origin_base_url": "bopathoftheteallotus.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Bō:_Path_of_the_Teal_Lotus_Wiki"
+        }
+      ],
+      "destination": "Bō Path of the Teal Lotus Wiki",
+      "destination_base_url": "bopathoftheteallotus.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "bopathoftheteallotuswiki.png",
+      "destination_main_page": "Bō:_Path_of_the_Teal_Lotus_Wiki",
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",

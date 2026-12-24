@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-24T07:40:06+00:00",
-  "commit": "682956d8cb9237be5b2980ef1faceade17fb9a58",
-  "count": 878,
+  "generated": "2026-12-24T07:41:33+00:00",
+  "commit": "597db964ce0c940ad9ff6b91e8f57c50bb43f761",
+  "count": 879,
   "sites": [
     {
       "id": "ca-detectiuconan",
@@ -10691,6 +10691,26 @@
       "destination_main_page": "Overwatch_Wiki",
       "destination_search_path": "/",
       "destination_content_path": "/w/",
+      "language": "EN"
+    },
+    {
+      "id": "en-owot",
+      "origins_label": "Our World Of Text Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Our World Of Text Fandom Wiki",
+          "origin_base_url": "owot.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Our_World_Of_Text_Wiki"
+        }
+      ],
+      "destination": "Our World of Text Wiki",
+      "destination_base_url": "wiki.ourworldoftext.com",
+      "destination_platform": "mediawiki",
+      "destination_icon": "ourworldoftextwiki.png",
+      "destination_main_page": "Main_Page",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
       "language": "EN"
     },
     {

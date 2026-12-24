@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-19T07:44:00+00:00",
-  "commit": "34461fa68b9a3fe5bd310747cea935d1c2549a9f",
-  "count": 879,
+  "generated": "2026-12-24T07:40:06+00:00",
+  "commit": "682956d8cb9237be5b2980ef1faceade17fb9a58",
+  "count": 878,
   "sites": [
     {
       "id": "ca-detectiuconan",
@@ -9304,26 +9304,6 @@
       "destination_main_page": "Gallowpedia",
       "destination_search_path": "/index.php",
       "destination_content_path": "/w/",
-      "language": "EN"
-    },
-    {
-      "id": "en-megabonk",
-      "origins_label": "Megabonk Fandom Wiki",
-      "origins": [
-        {
-          "origin": "Megabonk Fandom Wiki",
-          "origin_base_url": "megabonk.fandom.com",
-          "origin_content_path": "/wiki/",
-          "origin_main_page": "Megabonk_Wiki"
-        }
-      ],
-      "destination": "Megabonk Wiki",
-      "destination_base_url": "megabonk.wiki",
-      "destination_platform": "mediawiki",
-      "destination_icon": "megabonkwiki.png",
-      "destination_main_page": "Main_Page",
-      "destination_search_path": "/index.php",
-      "destination_content_path": "/wiki/",
       "language": "EN"
     },
     {

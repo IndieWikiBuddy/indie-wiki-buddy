@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-24T07:41:33+00:00",
-  "commit": "597db964ce0c940ad9ff6b91e8f57c50bb43f761",
-  "count": 879,
+  "generated": "2026-12-24T07:43:40+00:00",
+  "commit": "eb8fa4f52d43f39f01057f6a1142ddfb4eaf23e1",
+  "count": 880,
   "sites": [
     {
       "id": "ca-detectiuconan",
@@ -6554,6 +6554,26 @@
       "destination_search_path": "/w/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "Miraheze",
+      "language": "EN"
+    },
+    {
+      "id": "en-globulation2",
+      "origins_label": "Globulation 2 Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Globulation 2 Fandom Wiki",
+          "origin_base_url": "globulation-2.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Globulation_2_Wiki"
+        }
+      ],
+      "destination": "Globulation 2 Wiki",
+      "destination_base_url": "globulation2.org",
+      "destination_platform": "mediawiki",
+      "destination_icon": "globulation2.png",
+      "destination_main_page": "Main_Page",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
       "language": "EN"
     },
     {

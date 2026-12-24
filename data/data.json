@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-24T07:43:40+00:00",
-  "commit": "eb8fa4f52d43f39f01057f6a1142ddfb4eaf23e1",
+  "generated": "2026-12-24T08:38:20+00:00",
+  "commit": "f597b9e6e8c35b32d78b96369b2ddb535e9bb972",
   "count": 880,
   "sites": [
     {
@@ -12996,7 +12996,7 @@
       "origins_label": "SiIvaGunner Fandom Wiki",
       "origins": [
         {
-          "origin": "SiIvagunner Fandom Wiki",
+          "origin": "SiIvaGunner Fandom Wiki",
           "origin_base_url": "siivagunner.fandom.com",
           "origin_content_path": "/wiki/",
           "origin_main_page": "SiIvaGunner_Wiki"
@@ -14038,7 +14038,7 @@
     },
     {
       "id": "en-supersmashbros",
-      "origins_label": "Super Smash Bros. Fandom & Neoseeeker Wikis",
+      "origins_label": "Super Smash Bros. Fandom & Neoseeker Wikis",
       "origins": [
         {
           "origin": "Super Smash Bros. Fandom Wiki",
@@ -17874,7 +17874,7 @@
       "origins_label": "Mario Fandom Wiki",
       "origins": [
         {
-          "origin": "Mario Fandom Wikii",
+          "origin": "Mario Fandom Wiki",
           "origin_base_url": "mario.fandom.com/fr",
           "origin_content_path": "/wiki/",
           "origin_main_page": "Wiki_Mario"

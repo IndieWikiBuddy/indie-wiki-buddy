@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "generated": "2026-12-24T08:38:20+00:00",
   "commit": "f597b9e6e8c35b32d78b96369b2ddb535e9bb972",
-  "count": 880,
+  "count": 881,
   "sites": [
     {
       "id": "ca-detectiuconan",
@@ -11396,6 +11396,26 @@
       "destination_main_page": "Main_Page",
       "destination_search_path": "/w/index.php",
       "destination_content_path": "/wiki/",
+      "language": "EN"
+    },
+    {
+      "id": "en-pokemonbronzeforever",
+      "origins_label": "Pokémon: Bronze Forever Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Pokémon: Bronze Forever Fandom Wiki",
+          "origin_base_url": "pokemon-bronze-forever.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Pokemon_Bronze_Forever_Wiki"
+        }
+      ],
+      "destination": "PBF Wiki",
+      "destination_base_url": "www.bronzeforever.net",
+      "destination_platform": "custom",
+      "destination_icon": "pokemonbronzeforever.png",
+      "destination_main_page": "wiki",
+      "destination_search_path": "/en/wiki/?q=",
+      "destination_content_path": "/en/",
       "language": "EN"
     },
     {
